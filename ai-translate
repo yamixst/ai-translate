@@ -1,0 +1,3 @@
+#!/usr/bin/sh
+
+uv run ai-translate.py $@
