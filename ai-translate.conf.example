@@ -1,0 +1,23 @@
+# ai-translate configuration file
+# Copy this file to ai-translate.conf and fill in your settings
+# Environment variables OPENAI_API_KEY and OPENAI_BASE_URL take precedence over these settings
+
+[openai]
+# OpenAI API key (can also be set via OPENAI_API_KEY environment variable)
+api_key = sk-your-api-key-here
+
+# OpenAI API base URL (can also be set via OPENAI_BASE_URL environment variable)
+# Default: https://api.openai.com/v1
+# For DeepSeek: https://api.deepseek.com/v1
+base_url = https://api.openai.com/v1
+
+# Model to use for translation
+# Examples: gpt-4o-mini, gpt-4o, deepseek-chat
+model = gpt-4o-mini
+
+[translation]
+# Default source language (ISO 639-1 two-letter code)
+source_lang = en
+
+# Default target language (ISO 639-1 two-letter code)
+target_lang = ru
